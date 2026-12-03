@@ -1,5 +1,5 @@
 // Offline cache for the CF1 reviewer. Bump VERSION whenever you upload a new index.html.
-const VERSION = "cf1-v2-2026-12-03";
+const VERSION = "cf1-v2.1-2026-12-03";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
